@@ -28,6 +28,7 @@ Chỉ dùng cho người sở hữu game.
    - **thư mục dump** đã giải mã (có `eboot.bin` dạng fSELF) — nhanh, tốn ít chỗ nhất; hoặc
    - **gói `.pkg`** của game — công cụ sẽ tự giải nén (xem dung lượng bên dưới).
 3. **PSVIETHOA FPKG Builder** (`fpkg-cli.exe`) — để đóng gói Update pkg và đọc file `.pkg`.
+   Tải bản `…-Windows-x64-Setup.exe` ở https://github.com/thanhsondev/PSVIETHOA-FPKG-Builder/releases/latest
 4. Dung lượng trống ở **thư mục xuất**: khoảng **245 GB** (gói Update ~1 GB + gói đầy đủ đi kèm
    `.remastered.pkg` ~207 GB + file đã vá ~30 GB).
    Nếu nguồn là gói `.pkg`: cần thêm khoảng **540 GB** cho **thư mục giải nén** tạm (có thể đặt ở ổ khác,
@@ -87,6 +88,6 @@ VIETHOA.bat export --patch GTA6_VIETHOA_{VERSION}.vipatch --game "D:\PPSA38500" 
 
 - Font **Be Vietnam Pro** © 2021 The Be Vietnam Pro Project Authors, giấy phép SIL Open Font License 1.1 —
   xem `LICENSE_FONT_BeVietnamPro_OFL.txt`. Các font khác của game giữ nguyên glyph gốc, chỉ ghép thêm dấu.
-- Đóng gói pkg: PSVIETHOA FPKG Builder (công cụ bên ngoài, không kèm theo đây).
+- Đóng gói pkg: PSVIETHOA FPKG Builder (https://github.com/thanhsondev/PSVIETHOA-FPKG-Builder), công cụ bên ngoài, không kèm theo đây.
 - Grand Theft Auto VI © Rockstar Games / Take-Two Interactive. Đây là bản Việt hoá không chính thức,
   không liên quan tới Rockstar Games. Bộ vá không chứa file game; bạn phải tự sở hữu game.

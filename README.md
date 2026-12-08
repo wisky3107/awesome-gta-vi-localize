@@ -67,7 +67,7 @@ Python 3.10+; `pip install -r requirements.txt` (numpy, fonttools, pillow; capst
 - [forge9](https://github.com/nineforge0/forge9) (MIT) — inverting the white-box to re-encrypt TOCs.
 - [blader/humanizer](https://github.com/blader/humanizer) — the anti-"AI style" rules our Vietnamese style guide
   is adapted from.
-- PSVIETHOA FPKG Builder (PSVIETHOA team, engine by Drakmor) — building PS5 packages.
+- [PSVIETHOA FPKG Builder](https://github.com/thanhsondev/PSVIETHOA-FPKG-Builder) (PSVIETHOA team, engine by Drakmor) — building PS5 packages.
 - Fonts used by the Vietnamese build: Be Vietnam Pro (SIL OFL 1.1).
 
 Grand Theft Auto VI © Rockstar Games / Take-Two Interactive. This is an unofficial fan project, not affiliated

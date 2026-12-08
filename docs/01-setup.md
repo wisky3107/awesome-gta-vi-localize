@@ -9,7 +9,7 @@
   PKG Manager / Direct Install. Any setup that installs fake update packages works.
 - **Windows PC**, Python 3.10+, ~1 TB free disk if you want to keep a full dump plus build outputs
   (the full game is 541 GB, an update build writes a 207 GB companion package).
-- **PSVIETHOA FPKG Builder** (`fpkg-cli.exe`) to build PS5 packages. It bundles Sony's publishing tools
+- **[PSVIETHOA FPKG Builder](https://github.com/thanhsondev/PSVIETHOA-FPKG-Builder)** (`fpkg-cli.exe`) to build PS5 packages. It bundles Sony's publishing tools
   (`prospero-pub-cmd img_create`), which the chained-update script also uses.
 - **ViceViewerVI** (optional but recommended): a GUI archive browser and its `names.txt.gz` hash → name list,
   which turns hashed table names into readable ones (`settings`, `global`, `int_01`…).
