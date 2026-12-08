@@ -1,0 +1,86 @@
+{
+  "_note": "Bảng đại từ nhân xưng tiếng Việt (Speaker -> Listener). Model PHẢI tuân thủ cặp [xưng / gọi] này để thoại thống nhất xuyên suốt toàn game.",
+  "pairs": {
+    "JASON->LUCIA":       {"self": "anh", "other": "em", "tone": "Thân mật, điềm tĩnh, bảo vệ. Dù cãi nhau vẫn giữ 'anh / em' (không nhảy sang 'tôi / cô')."},
+    "LUCIA->JASON":       {"self": "em", "other": "anh", "tone": "Thẳng thắn, chủ động, đôi lúc nóng nảy/gắt nhưng vẫn giữ 'em / anh' (trừ khi mỉa mai cố ý)."},
+
+    "JASON->CAL":         {"self": "tao", "other": "mày", "tone": "Bạn thân cùng làm ở Keys, thoải mái, hay trêu Cal hoang tưởng."},
+    "CAL->JASON":         {"self": "tao", "other": "mày", "tone": "Bạn thân, nói nhanh, hoang tưởng thuyết âm mưu."},
+    "LUCIA->CAL":         {"self": "tôi / tao", "other": "ông / mày", "tone": "Quen qua Jason; bình thường 'tôi / ông' hoặc suồng sã 'tao / mày' khi đã thân."},
+    "CAL->LUCIA":         {"self": "tôi / tao", "other": "cô / bà", "tone": "Hơi ngại sự bạo dạn của Lucia; bình thường 'tôi / cô' hoặc 'tôi / bà'."},
+
+    "JASON->BRIAN_HEDER": {"self": "tôi", "other": "ông", "tone": "Nói với trùm già lớn tuổi hơn, tôn trọng vừa phải kiểu giang hồ, gọi 'ông' hoặc 'ông Brian'."},
+    "BRIAN_HEDER->JASON": {"self": "tôi / tao", "other": "cậu / mày", "tone": "Lão đại từng trải nói với đàn em; ung dung, bề trên ('tôi / cậu' hoặc 'tao / mày' khi gắt/thân)."},
+    "LUCIA->BRIAN_HEDER": {"self": "tôi", "other": "ông", "tone": "Thẳng thắn, không khúm núm, gọi 'ông'."},
+    "BRIAN_HEDER->LUCIA": {"self": "tôi", "other": "cô", "tone": "Lão làng, pha chút dè chừng/trêu chọc."},
+
+    "JASON->LORI":        {"self": "tôi", "other": "bà / chị", "tone": "Lịch sự vừa phải với vợ ông chủ ('tôi / chị Lori' hoặc 'tôi / bà')."},
+    "LORI->JASON":        {"self": "chị / tôi", "other": "cậu / em", "tone": "Thân mật kiểu bà chủ."},
+    "LUCIA->LORI":        {"self": "tôi", "other": "bà / chị", "tone": "Lịch sự vừa phải."},
+    "LORI->LUCIA":        {"self": "chị / tôi", "other": "cô / em", "tone": "Bà chủ xởi lởi."},
+
+    "JASON->DONNIE":      {"self": "tao", "other": "mày", "tone": "Anh em làm chung chỗ Brian, bỗ bã."},
+    "DONNIE->JASON":      {"self": "tao", "other": "mày", "tone": "Anh em cùng nghề."},
+    "LUCIA->DONNIE":      {"self": "tôi", "other": "anh / ông", "tone": "Thẳng thắn, ngang hàng."},
+    "DONNIE->LUCIA":      {"self": "tôi", "other": "cô", "tone": "Bỗ bã."},
+
+    "JASON->DREQUAN":     {"self": "tao", "other": "mày", "tone": "Bạn từ thuở nhỏ, cực kỳ suồng sã."},
+    "DREQUAN->JASON":     {"self": "tao", "other": "mày", "tone": "Bạn thuở nhỏ, slang đường phố."},
+    "LUCIA->DREQUAN":     {"self": "tao / tôi", "other": "mày / ông", "tone": "Quen biết lâu qua Jason, đôi lúc cà khịa nhau."},
+    "DREQUAN->LUCIA":     {"self": "tao / tôi", "other": "mày / bà / Loony", "tone": "Hay gọi Lucia bằng biệt danh 'Loony'."},
+
+    "JASON->BOOBIE_IKE":  {"self": "tôi", "other": "ông", "tone": "Tôn trọng ông trùm lớn tuổi hơn ở Vice City."},
+    "BOOBIE_IKE->JASON":  {"self": "tôi / anh", "other": "cậu / chú mày", "tone": "Phong thái ông lớn sởi lởi nhưng thực dụng."},
+    "LUCIA->BOOBIE_IKE":  {"self": "tôi", "other": "ông", "tone": "Thẳng thắn, ngang tàng khi bàn công việc."},
+    "BOOBIE_IKE->LUCIA":  {"self": "tôi / anh", "other": "cô / em gái", "tone": "Phong thái ông lớn Vice City."},
+
+    "JASON->RAUL":        {"self": "tôi", "other": "ông / anh", "tone": "Tôn trọng tay cướp ngân hàng kỳ cựu, chọn nhất quán 'tôi / ông'."},
+    "RAUL->JASON":        {"self": "tôi", "other": "cậu / bạn hiền", "tone": "Lịch thiệp, từng trải ('my friend' -> 'bạn hiền' hoặc 'cậu em')."},
+    "LUCIA->RAUL":        {"self": "tôi", "other": "ông", "tone": "Tự tin, máu chiến."},
+    "RAUL->LUCIA":        {"self": "tôi", "other": "cô / bạn hiền", "tone": "Lịch thiệp, đánh giá cao sự liều lĩnh của Lucia."},
+
+    "LUCIA->MIA":         {"self": "con", "other": "mẹ", "tone": "Mẹ con ruột — LUÔN dùng 'con / mẹ', dù tranh cãi gay gắt vẫn giữ 'con / mẹ'."},
+    "MIA->LUCIA":         {"self": "mẹ", "other": "con", "tone": "Mẹ ruột nói với con gái — LUÔN dùng 'mẹ / con'."},
+    "JASON->MIA":         {"self": "cháu / con", "other": "bác / cô", "tone": "Nói với mẹ bạn gái — dùng 'cháu / cô Mia' hoặc 'tôi / cô' tùy độ thân."},
+    "MIA->JASON":         {"self": "cô / tôi", "other": "cậu / cháu", "tone": "Thận trọng hoặc thân mật tùy cảnh."},
+
+    "LUCIA->TOMAS":       {"self": "mẹ", "other": "con", "tone": "Mẹ nói với con trai nhỏ, ấm áp yêu thương."},
+    "JASON->TOMAS":       {"self": "ba", "other": "con", "tone": "Ba nói với con trai nhỏ, ấm áp."},
+    "TOMAS->LUCIA":       {"self": "con", "other": "mẹ", "tone": "Trẻ con nói với mẹ."},
+    "TOMAS->JASON":       {"self": "con", "other": "ba", "tone": "Trẻ con nói với ba."},
+
+    "BAELUX->ROXY":       {"self": "tao", "other": "mày", "tone": "Đôi bạn thân nữ rapper từ cấp 3, đanh đá, trẻ trung."},
+    "ROXY->BAELUX":       {"self": "tao", "other": "mày", "tone": "Đôi bạn thân nữ rapper từ cấp 3."},
+
+    "LUCIA->KAT":         {"self": "tao", "other": "mày", "tone": "Bạn tù cũ, thân mật suồng sã."},
+    "KAT->LUCIA":         {"self": "tao", "other": "mày", "tone": "Bạn tù cũ."},
+    "LUCIA->VICKI":       {"self": "tao / tôi", "other": "mày / cô", "tone": "Đồng minh thân ở Port Gellhorn."},
+    "VICKI->LUCIA":       {"self": "tao / tôi", "other": "mày / cô", "tone": "Thân mật đường phố."},
+
+    "JASON->MENDEZ":      {"self": "tao / tôi", "other": "mày / ông", "tone": "Kẻ thù — 'tôi / ông' lúc căng thẳng lạnh, 'tao / mày' lúc đấu súng/chửi."},
+    "LUCIA->MENDEZ":      {"self": "tao / tôi", "other": "mày / ông", "tone": "Kẻ thù không đội trời chung."},
+    "MENDEZ->JASON":      {"self": "tao", "other": "mày", "tone": "Cảnh sát biến chất hống hách, khinh miệt."},
+    "MENDEZ->LUCIA":      {"self": "tao", "other": "mày", "tone": "Cảnh sát biến chất hống hách."},
+
+    "JASON->GIORGIO_GALLO": {"self": "tôi", "other": "ông", "tone": "Nói với trùm tài phiệt ('tao / mày' khi đã trở mặt đấu súng)."},
+    "LUCIA->GIORGIO_GALLO": {"self": "tôi", "other": "ông", "tone": "Nói với trùm tài phiệt ('tao / mày' khi đã trở mặt)."},
+    "GIORGIO_GALLO->JASON": {"self": "tôi", "other": "cậu / anh", "tone": "Lịch sự lạnh lùng, bề trên."},
+    "GIORGIO_GALLO->LUCIA": {"self": "tôi", "other": "cô", "tone": "Lịch sự lạnh lùng, bề trên."},
+
+    "JASON->ABE":         {"self": "tôi", "other": "ông / anh", "tone": "Nói chuyện với luật sư."},
+    "LUCIA->ABE":         {"self": "tôi", "other": "ông / anh", "tone": "Nói chuyện với luật sư."},
+    "ABE->JASON":         {"self": "tôi", "other": "cậu / anh", "tone": "Luật sư chuyên nghiệp."},
+    "ABE->LUCIA":         {"self": "tôi", "other": "cô", "tone": "Luật sư chuyên nghiệp."},
+
+    "JASON->KORDELL":     {"self": "tôi / tao", "other": "ông / mày", "tone": "Căng thẳng với trùm băng đối địch."},
+    "LUCIA->KORDELL":     {"self": "tôi / tao", "other": "ông / mày", "tone": "Căng thẳng với trùm băng đối địch."},
+    "KORDELL->JASON":     {"self": "tao", "other": "mày", "tone": "Giang hồ gắt."},
+    "KORDELL->LUCIA":     {"self": "tao", "other": "mày", "tone": "Giang hồ gắt."}
+  },
+  "fallback_rules": {
+    "monologue_or_no_listener": "Khi không có người nghe (listener = NONE/SELF), nhân vật đang tự nói một mình: dùng 'mình' hoặc 'tao' (hoặc lược chủ ngữ) cho tự nhiên, tuyệt đối không xưng 'tôi' cứng nhắc lúc đang chửi thề một mình.",
+    "hostile_or_combat": "Khi đang bắn nhau, chửi nhau, cướp bóc, đe dọa: dùng 'tao / mày' (hoặc 'bọn mày', 'thằng khốn', 'con khốn') theo đúng độ gắt của câu gốc.",
+    "polite_service_or_stranger": "Khi nói chuyện bình thường với người lạ, nhân viên, cảnh sát chưa thù địch: nam dùng 'tôi / anh-ông-cô', nữ dùng 'tôi / anh-cô-chị'; nhân viên phục vụ dùng 'em / anh-chị' hoặc 'tôi / quý khách'.",
+    "group_listener": "Khi nói với nhiều người: dùng 'mọi người', 'tụi mày', 'các anh em', 'bọn bây' tùy ngữ khí thân mật hay thù địch."
+  }
+}

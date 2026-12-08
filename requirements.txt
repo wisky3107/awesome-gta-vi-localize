@@ -1,0 +1,4 @@
+numpy>=1.24        # tools/release/make_vipatch.py
+fonttools>=4.40    # 04_fonts: TTF/OTF -> game font
+pillow>=10.0       # 04_fonts: previews and font matching sheets
+capstone>=5.0      # optional: disassembly check in the eboot patch scripts

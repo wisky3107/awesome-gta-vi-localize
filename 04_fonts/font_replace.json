@@ -1,0 +1,16 @@
+{
+  "_note": "Font game -> TTF/OTF trong 04_fonts/candidates. enabled=false: giữ font gốc + ghép dấu. Xem FONT_MAPPING.md.",
+  "replace": {
+    "robin_pro_regular":                     {"file": "candidates/BeVietnamPro-Regular.ttf",        "enabled": true},
+    "robin_pro_bold":                        {"file": "candidates/BeVietnamPro-Bold.ttf",           "enabled": true},
+    "gta_art_deco_regular":                  {"file": "candidates/BeVietnamPro-Medium.ttf",         "enabled": false},
+    "gta_art_deco_bold":                     {"file": "candidates/BeVietnamPro-Bold.ttf",           "enabled": false},
+    "gta_art_deco_condensed_bold":           {"file": "candidates/BarlowCondensed-SemiBold.ttf",    "enabled": false},
+    "gta_art_deco_gamer_condensed_bold":     {"file": "candidates/BarlowCondensed-SemiBold.ttf",    "enabled": false},
+    "gta_art_deco_condensed_heavy":          {"file": "candidates/BarlowCondensed-ExtraBold.ttf",   "enabled": false},
+    "futura_book":                           {"file": "candidates/LeagueSpartan[wght].ttf", "axes": {"wght": 400}, "enabled": false},
+    "machine_pro":                           {"file": "candidates/Anton-Regular.ttf",               "enabled": false},
+    "gta_subtract":                          {"file": "candidates/ChakraPetch-Light.ttf",           "enabled": false},
+    "bookman_oldstyle_bold":                 {"file": "candidates/texgyrebonum-bold.otf",           "enabled": false}
+  }
+}

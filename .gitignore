@@ -1,0 +1,19 @@
+# game data and build output never go into git
+*.rpf
+*.pkg
+*.bin
+*.elf
+*.vipatch
+gfxfontlib_*
+01_extracted_pkg/
+02_rpf_unpacked/
+03_localization/raw_export/
+03_localization/pipeline/batches/
+03_localization/translated/
+04_fonts/original/
+04_fonts/candidates/
+04_fonts/patched*/
+05_repacked_rpf/
+tools/ViceViewerVI/
+__pycache__/
+*.pyc

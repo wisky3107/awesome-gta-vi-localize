@@ -1,0 +1,86 @@
+﻿term_en,term_vi,rule,category,note
+Vice City,Vice City,keep,location,Thành phố chính (không dịch)
+Leonida,Leonida,keep,location,Bang Leonida
+Leonida Keys,Leonida Keys,keep,location,Quần đảo Leonida Keys
+Key Lento,Key Lento,keep,location,Đảo Key Lento
+Port Gellhorn,Port Gellhorn,keep,location,Thành phố Port Gellhorn
+Kelly County,Hạt Kelly,translate,location,Hạt Kelly (hoặc giữ Kelly County nếu tên riêng ngắn)
+Vice-Dale County,Hạt Vice-Dale,translate,location,Hạt Vice-Dale
+Ambrosia,Ambrosia,keep,location,Thị trấn công nghiệp Ambrosia
+Grassrivers,Grassrivers,keep,location,Vùng đầm lầy Grassrivers
+Mount Kalaga,Núi Kalaga,translate,location,Vườn quốc gia Núi Kalaga
+Liberty City,Liberty City,keep,location,Thành phố Liberty City
+Ocean Beach,Ocean Beach,keep,location,Khu Ocean Beach
+Hamlet,Hamlet,keep,location,Khu Hamlet / nhà tù Hamlet
+Bayside,Bayside,keep,location,Khu Bayside
+La Perle,La Perle,keep,location,Khu La Perle
+Rockridge,Rockridge,keep,location,Khu Rockridge
+Waning Sands,Waning Sands,keep,location,Khu Waning Sands
+Southside,Southside,keep,location,Khu Southside
+Starlet Motel,Nhà nghỉ Starlet,translate,location,Nhà nghỉ Starlet
+Leonida Penitentiary,Nhà tù Leonida,translate,location,Nhà tù bang Leonida
+Hamlet Correctional,Trại giam Hamlet,translate,location,Trại giam Hamlet
+Sinfrontera National Bank,Ngân hàng Quốc gia Sinfrontera,translate,location,Ngân hàng ở Chương 3
+Lucia,Lucia,keep,character,Nhân vật chính
+Lucia Caminos,Lucia Caminos,keep,character,Tên đầy đủ
+Jason,Jason,keep,character,Nhân vật chính
+Jason Duval,Jason Duval,keep,character,Tên đầy đủ
+Tomás,Tomás,keep,character,Con trai Jason & Lucia
+Tommy,Tommy,keep,character,Tên thân mật của Tomás
+Brian Heder,Brian Heder,keep,character,Lão trùm buôn lậu ở Keys
+Lori,Lori,keep,character,Vợ Brian Heder
+Cal Hampton,Cal Hampton,keep,character,Bạn thân Jason
+Donnie,Donnie,keep,character,Phi công của Brian
+Boobie Ike,Boobie Ike,keep,character,Ông trùm Vice City
+Dre'Quan,Dre'Quan,keep,character,Bạn thuở nhỏ Jason / đối tác Boobie
+Dre'Quan Priest,Dre'Quan Priest,keep,character,Tên đầy đủ
+Real Dimez,Real Dimez,keep,character,Bộ đôi nữ rapper
+Bae-Luxe,Bae-Luxe,keep,character,Thành viên Real Dimez
+Roxy,Roxy,keep,character,Thành viên Real Dimez
+Raul Bautista,Raul Bautista,keep,character,Tay cướp ngân hàng kỳ cựu
+Mia Caminos,Mia Caminos,keep,character,Mẹ Lucia
+Aldo Méndez,Aldo Méndez,keep,character,Đại úy cảnh sát biến chất
+Giorgio Gallo,Giorgio Gallo,keep,character,Tài phiệt vận tải biển
+Abe Gonzalez,Abe Gonzalez,keep,character,Luật sư
+Kordell Grant,Kordell Grant,keep,character,Thủ lĩnh băng đối địch sân bay
+Vicki,Vicki,keep,character,Vũ nữ ở Delights
+Dunk Porter,Dunk Porter,keep,character,Tay buôn ma túy Port Gellhorn
+Kat,Kat,keep,character,Bạn tù cũ của Lucia
+Mattia,Mattia,keep,character,Bạn trai của Kat
+Kingfishers,Kingfishers,keep,faction,Băng nhóm Kingfishers
+Jack of Hearts,Jack of Hearts,keep,brand,Câu lạc bộ của Boobie Ike
+Only Raw Records,Only Raw Records,keep,brand,Hãng thu âm của Boobie & Dre'Quan
+Delights,Delights,keep,brand,Câu lạc bộ ở Port Gellhorn
+Thrillbilly Mud Club,Thrillbilly Mud Club,keep,brand,Câu lạc bộ đua xe bùn
+Mud Club,Mud Club,keep,brand,Viết tắt Thrillbilly Mud Club
+Snapmatic,Snapmatic,keep,app,Ứng dụng chụp ảnh / mạng xã hội
+BuckMe,BuckMe,keep,app,Ứng dụng tài chính / tiết kiệm
+Peekhole,Peekhole,keep,app,Nền tảng nội dung người lớn châm biếm
+Rockstar,Rockstar,keep,brand,Nhà phát triển
+Seashark,Seashark,keep,vehicle,Mô tô nước Seashark
+Ganado,Ganado,keep,vehicle,Tên mẫu xe
+Focus,Tập trung,translate,gameplay,Kỹ năng đặc biệt Focus
+Wanted Level,Mức truy nã,translate,gameplay,Cấp độ truy nã
+Criminal Profile,Hồ sơ tội phạm,translate,gameplay,Hệ thống tính cách/tội phạm
+Relationship,Mối quan hệ,translate,gameplay,Hệ thống quan hệ Jason-Lucia
+Subtitles,Phụ đề,translate,ui,UI chuẩn
+Settings,Cài đặt,translate,ui,UI chuẩn
+Controls,Điều khiển,translate,ui,UI chuẩn
+Display,Hiển thị,translate,ui,UI chuẩn
+Audio,Âm thanh,translate,ui,UI chuẩn
+Language,Ngôn ngữ,translate,ui,UI chuẩn
+Map,Bản đồ,translate,ui,UI chuẩn
+Pause,Tạm dừng,translate,ui,UI chuẩn
+Brightness,Độ sáng,translate,ui,UI chuẩn
+Options,Tùy chọn,translate,ui,UI chuẩn
+Continue,Tiếp tục,translate,ui,UI chuẩn
+Load Game,Tải màn chơi,translate,ui,UI chuẩn
+Save Game,Lưu trò chơi,translate,ui,UI chuẩn
+Quit Game,Thoát trò chơi,translate,ui,UI chuẩn
+New Game,Trò chơi mới,translate,ui,UI chuẩn
+In Spanish:,(Tiếng Tây Ban Nha):,translate,subtitle_prefix,Giữ thống nhất cho dòng tiếng Tây Ban Nha
+In Creole:,(Tiếng Creole):,translate,subtitle_prefix,Giữ thống nhất cho dòng tiếng Creole
+In Filipino:,(Tiếng Philippines):,translate,subtitle_prefix,Giữ thống nhất cho dòng tiếng Philippines
+In French:,(Tiếng Pháp):,translate,subtitle_prefix,Giữ thống nhất cho dòng tiếng Pháp
+In Portuguese:,(Tiếng Bồ Đào Nha):,translate,subtitle_prefix,Giữ thống nhất cho dòng tiếng Bồ Đào Nha
+Unknown Language:,(Ngôn ngữ không xác định):,translate,subtitle_prefix,Giữ thống nhất
